@@ -9,12 +9,17 @@ export const SOCIAL = {
   },
   github: {
     title: "GitHub",
-    handle: "msadiq7786",
+    handle: "iamxsadiq",
     href: config.socials.github,
+  },
+  x: {
+    title: "X",
+    handle: "@iamxsadiq",
+    href: config.socials.x,
   },
   linkedin: {
     title: "LinkedIn",
-    handle: "mhsadiq",
+    handle: "iamxsadiq",
     href: config.socials.linkedin,
   },
   whatsapp: {
