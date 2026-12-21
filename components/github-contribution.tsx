@@ -1,5 +1,6 @@
 "use client";
 
+import { config } from "@/config/config";
 import { useTheme } from "next-themes";
 import { GitHubCalendar } from "react-github-calendar";
 
@@ -12,7 +13,7 @@ function GithubContribution() {
         development practice, project work, and open source coding activity.
       </p>
       <GitHubCalendar
-        username="msadiq7786"
+        username="iamxsadiq"
         colorScheme={resolvedTheme === "dark" ? "dark" : "light"}
       />
     </div>
